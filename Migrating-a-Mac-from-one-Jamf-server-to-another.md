@@ -9,9 +9,6 @@ Macs can be migrated from one Jamf to another by setting up one of these two scr
 * jamf-migrate-to-prestage-enrolled
 
 
-
-
-
 Both scripts will remove the existing MDM profile, then enroll the Mac in the destination Jamf.  As the names indicate, the end result is a user-enrolled Mac or a prestage-enrolled Mac.  
 
 It doesn't matter if the Mac was originally prestage-enrolled or user-enrolled - both scripts can use the Jamf API to remove the MDM Profile on prestage-enrolled Macs when the profile is marked non-removable.
@@ -24,7 +21,8 @@ Since user interaction is required, the scripts will prompt the user with instru
 
 
 
- **jamf-migrate-to-user-enrolled** To use this script you will need an Enrollment Invitation in the destination Jamf, configured to not require login.
+ **jamf-migrate-to-user-enrolled** 
+To use this script you will need an Enrollment Invitation in the destination Jamf, configured to not require login.
 
 The script will use this to download the enrollment profile, to install the new MDM Profile.
 
@@ -90,7 +88,6 @@ Once the profile is installed, the user is demoted (if they were not originally 
 
 
  **jamf-migrate-to-prestage-enrolled**
-
 
 
 The script to migrate a Mac as prestage-enrolled requires that the Mac be reassigned to the destination Jamf first, ie in ASM/ABM.  The Mac must be assigned to a Prestage Enrollment in the destination or the script will exit with an error.
