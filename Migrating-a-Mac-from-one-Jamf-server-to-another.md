@@ -22,6 +22,8 @@ Since user interaction is required, the scripts will prompt the user with instru
 
 
  **jamf-migrate-to-user-enrolled** 
+
+
 To use this script you will need an Enrollment Invitation in the destination Jamf, configured to not require login.
 
 The script will use this to download the enrollment profile, to install the new MDM Profile.
