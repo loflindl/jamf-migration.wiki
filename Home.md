@@ -287,38 +287,4 @@ data-linked-resource-container-version="4" width="380" />
 
   
 
-## Attachments:
 
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_20-55-2.png](attachments/540311553/540311555.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_20-55-40.png](attachments/540311553/540311556.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_20-56-14.png](attachments/540311553/540311557.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-7-15.png](attachments/540311553/540311559.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-8-11.png](attachments/540311553/540311560.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-22-10.png](attachments/540311553/540311561.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-22-54.png](attachments/540311553/540311562.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-23-17.png](attachments/540311553/540311563.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-27-2.png](attachments/540311553/540311564.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-36-28.png](attachments/540311553/540311565.png)
-(image/png)  
-<img src="images/icons/bullet_blue.gif" width="8" height="8" />
-[image-2024-5-9_21-49-31.png](attachments/540311553/540311566.png)
-(image/png)  
