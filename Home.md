@@ -1,1 +1,2 @@
-Start page
+-   [Migrating a Mac from one Jamf server to
+    another](Migrating_a_Mac_from_one_Jamf_server_to_another)
