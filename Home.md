@@ -1,3 +1,4 @@
+## Migrating a Mac from one Jamf server to another
 
 To consolidate on one Jamf instance, or migrate from on-prem Jamf to
 cloud Jamf, you either have to re-enroll your Macs manually, or find a
