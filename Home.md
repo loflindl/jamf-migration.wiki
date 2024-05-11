@@ -1,6 +1,3 @@
-# Migrating a Mac from one Jamf server to another
-
-  
 
 To consolidate on one Jamf instance, or migrate from on-prem Jamf to
 cloud Jamf, you either have to re-enroll your Macs manually, or find a
@@ -36,7 +33,7 @@ used to customize the messages for your organization.
 
   
 
-**jamf-migrate-to-user-enrolled  
+**jamf-migrate-to-user-enrolled**
   
 **To use this script you will need an Enrollment Invitation in the
 destination Jamf, configured to not require login.  
