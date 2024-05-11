@@ -33,7 +33,7 @@ used to customize the messages for your organization.
 
   
 
-**jamf-migrate-to-user-enrolled  
+**jamf-migrate-to-user-enrolled**
   
 **To use this script you will need an Enrollment Invitation in the
 destination Jamf, configured to not require login.  
